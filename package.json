@@ -1,0 +1,12 @@
+{
+  "name": "wnv-committee",
+  "private": true,
+  "type": "module",
+  "description": "World News & Views committee meeting page (static, GitHub Pages). Dev dependency is for tests only.",
+  "scripts": {
+    "test": "node tests/rules-test.mjs"
+  },
+  "devDependencies": {
+    "firebase": "12.19.0"
+  }
+}
