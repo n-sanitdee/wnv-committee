@@ -824,7 +824,7 @@ function renderSummary() {
 
   const notes = ids.filter((id) => resp[id]?.note).map((id) => h('li', null, h('b', {text: nameOf(id, true) + ': '}), resp[id].note));
 
-  box.replaceChildren(
+  box.replaceChildren(...[
     h('div', {class: 'sum-head'}, h('h2', {text: t().sumTitle}), h('span', {class: 'live', text: t().live})),
     h('p', {class: 'muted', style: 'margin:0', text: t().responded(n, ids.length)}),
     h('div', {class: 'progress'}, ids.map((id) => h('span', {class: 'pill' + (isAnswered(id) ? ' yes' : '')}, (isAnswered(id) ? '✓ ' : '') + nameOf(id, true)))),
@@ -847,7 +847,7 @@ function renderSummary() {
       h('tbody', null, roleRows)),
     h('h3', {class: 'step-title', style: 'margin-top:22px', text: t().notesTitle}),
     notes.length ? h('ul', {class: 'note-list'}, notes) : h('p', {class: 'muted', text: t().noNotes}),
-  );
+  ].filter(Boolean));
 }
 
 document.getElementById('lang').addEventListener('click', () => {
