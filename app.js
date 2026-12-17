@@ -34,7 +34,7 @@ const datesCode = CODE_OK ? await derivedCode(code, 'dates') : '';
 
 // ── the meeting ──────────────────────────────────────────────────────────────────────────────────────────
 // Once the date is agreed: put it in T.en.when / T.th.when and set SHOW_JOIN to true (the link is meta.teamsUrl).
-const SHOW_JOIN = true;
+const SHOW_JOIN = false;
 const MEET_DAYS = [
   {key: 'd18', iso: '2026-12-18', noteEn: 'Last day of the marking break', noteTh: 'วันสุดท้ายของช่วงหยุดตรวจข้อสอบ'},
   {key: 'd21', iso: '2026-12-21', noteEn: '', noteTh: ''},
@@ -189,8 +189,8 @@ const DOC = {
 const T = {
   en: {
     other: 'ไทย', kicker: 'World News & Views · Committee', title: 'Kick-off meeting',
-    when: 'Friday 18 December 2026, 10:00–11:00 · Microsoft Teams', join: 'Join on Teams',
-    lead: "The meeting date is set, so you can skip question 2. If you have not chosen your host month or roles yet, please add them before the meeting. Your earlier answers are still saved.",
+    when: 'Kick-off meeting postponed until further notice', join: 'Join on Teams',
+    lead: "All World News & Views work is paused until we have enough committee members, so there is nothing to fill in for now. Your earlier answers are still saved. Thank you for your time.",
     agendaTitle: 'On the agenda',
     agenda: [
       ['Host of the month', 'One member hosts each month, January–May 2027. Each of us hosts once.'],
@@ -249,8 +249,8 @@ const T = {
   },
   th: {
     other: 'English', kicker: 'World News & Views · คณะกรรมการ', title: 'ประชุมเริ่มโครงการ',
-    when: 'วันศุกร์ที่ 18 ธันวาคม 2569 เวลา 10.00–11.00 น. · Microsoft Teams', join: 'เข้าประชุมผ่าน Teams',
-    lead: 'ได้วันประชุมแล้วค่ะ จึงข้ามข้อ 2 ได้เลย หากยังไม่ได้เลือกเดือนหรือบทบาท รบกวนเลือกก่อนประชุมนะคะ คำตอบเดิมของทุกท่านยังบันทึกไว้ครบค่ะ',
+    when: 'เลื่อนการประชุมเริ่มโครงการออกไปก่อนจนกว่าจะแจ้งให้ทราบอีกครั้ง', join: 'เข้าประชุมผ่าน Teams',
+    lead: 'ขอพักการดำเนินงานทั้งหมดของ World News & Views ไว้ก่อนจนกว่าจะมีกรรมการครบ ช่วงนี้ยังไม่ต้องกรอกข้อมูลใด ๆ ค่ะ คำตอบเดิมยังบันทึกไว้ ขอบคุณทุกท่านที่สละเวลาให้กับโครงการค่ะ',
     agendaTitle: 'วาระการประชุม',
     agenda: [
       ['กรรมการแต่ละเดือน', 'เดือนละ 1 ท่าน มกราคม–พฤษภาคม 2570 ท่านละ 1 ครั้ง'],
