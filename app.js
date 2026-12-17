@@ -34,7 +34,7 @@ const datesCode = CODE_OK ? await derivedCode(code, 'dates') : '';
 
 // ── the meeting ──────────────────────────────────────────────────────────────────────────────────────────
 // Once the date is agreed: put it in T.en.when / T.th.when and set SHOW_JOIN to true (the link is meta.teamsUrl).
-const SHOW_JOIN = false;
+const SHOW_JOIN = true;
 const MEET_DAYS = [
   {key: 'd18', iso: '2026-12-18', noteEn: 'Last day of the marking break', noteTh: 'วันสุดท้ายของช่วงหยุดตรวจข้อสอบ'},
   {key: 'd21', iso: '2026-12-21', noteEn: '', noteTh: ''},
@@ -189,8 +189,8 @@ const DOC = {
 const T = {
   en: {
     other: 'ไทย', kicker: 'World News & Views · Committee', title: 'Kick-off meeting',
-    when: 'New date to be agreed · Microsoft Teams', join: 'Join on Teams',
-    lead: "Our 14 December meeting has been postponed, so we need a new date. Please mark every time that works for you in question 2, by 12:00 on Thursday 17 December. If you have filled in this page before, your month, times, and roles are still saved, so only the date question is new.",
+    when: 'Friday 18 December 2026, 10:00–11:00 · Microsoft Teams', join: 'Join on Teams',
+    lead: "The meeting date is set, so you can skip question 2. If you have not chosen your host month or roles yet, please add them before the meeting. Your earlier answers are still saved.",
     agendaTitle: 'On the agenda',
     agenda: [
       ['Host of the month', 'One member hosts each month, January–May 2027. Each of us hosts once.'],
@@ -249,8 +249,8 @@ const T = {
   },
   th: {
     other: 'English', kicker: 'World News & Views · คณะกรรมการ', title: 'ประชุมเริ่มโครงการ',
-    when: 'อยู่ระหว่างนัดวันใหม่ · Microsoft Teams', join: 'เข้าประชุมผ่าน Teams',
-    lead: 'การประชุมวันที่ 14 ธันวาคมเลื่อนออกไป จึงขอนัดวันใหม่ค่ะ รบกวนเลือกทุกช่วงเวลาที่ท่านสะดวกในข้อ 2 ภายในวันพฤหัสบดีที่ 17 ธันวาคม เวลา 12.00 น. หากเคยกรอกหน้านี้แล้ว เดือน เวลา และบทบาทที่เลือกไว้ยังอยู่ครบ มีเพียงคำถามเรื่องวันประชุมที่เพิ่มเข้ามาค่ะ',
+    when: 'วันศุกร์ที่ 18 ธันวาคม 2569 เวลา 10.00–11.00 น. · Microsoft Teams', join: 'เข้าประชุมผ่าน Teams',
+    lead: 'ได้วันประชุมแล้วค่ะ จึงข้ามข้อ 2 ได้เลย หากยังไม่ได้เลือกเดือนหรือบทบาท รบกวนเลือกก่อนประชุมนะคะ คำตอบเดิมของทุกท่านยังบันทึกไว้ครบค่ะ',
     agendaTitle: 'วาระการประชุม',
     agenda: [
       ['กรรมการแต่ละเดือน', 'เดือนละ 1 ท่าน มกราคม–พฤษภาคม 2570 ท่านละ 1 ครั้ง'],
